@@ -1,4 +1,4 @@
-FROM ubuntu:noble
+FROM ubuntu:resolute
 
 LABEL maintainer="w@wltjr.com"
 
@@ -61,11 +61,12 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get -qq update && \
 	libogg-dev \
 	libopenjp2-7-dev \
 	libpam0g-dev \
-	libpaper1 \
+	libpaper2 \
 	libpaper-utils \
 	libcap-dev \
-	libpoppler134 \
-	libpoppler-cpp0v5 \
+	libpipewire-0.3 \
+	libpoppler156 \
+	libpoppler-cpp3 \
 	libpoppler-cpp-dev \
 	libpoppler-dev \
 	libpoppler-private-dev \

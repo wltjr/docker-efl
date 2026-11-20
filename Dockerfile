@@ -2,7 +2,7 @@ FROM ubuntu:noble
 
 LABEL maintainer="w@wltjr.com"
 
-ENV EFL_URL="https://download.enlightenment.org/rel/libs/efl/efl-1.28.1.tar.xz"
+ENV EFL_URL="https://download.enlightenment.org/rel/libs/efl/efl-1.29.0.tar.xz"
 ENV ELOGIND_URL="https://github.com/elogind/elogind/archive/refs/tags/V255.22.tar.gz"
 
 # update base system & install packages

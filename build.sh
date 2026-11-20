@@ -50,6 +50,7 @@ meson setup \
 	-Dg-mainloop=false \
 	-Dgstreamer=true \
 	-Dpulseaudio=true \
+	-Dpipewire=true \
 	-Dnetwork-backend=none \
 	-Dxpresent=false \
 	-Dinput=true \
